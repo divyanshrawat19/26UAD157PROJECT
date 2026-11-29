@@ -1,6 +1,6 @@
 # Python Beginner Challenge
 
-**Name:** Divyansh Rawat | **Roll No:** 157 | **Branch:** AI-DS | **Year:** 1st
+**Name:** Divyansh Rawat| **Branch:** AI-DS | **Year:** 1st
 
 This repo has my work for the Python Beginner Challenge. Part 1 is a set of small exercises I did while learning the basics, and Part 2 is a Student Management System that runs in the terminal.
 
